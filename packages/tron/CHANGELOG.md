@@ -1,5 +1,39 @@
 # @ant-design/web3-tron
 
+## 1.1.0
+
+### Minor Changes
+
+- 2ae483c: feat: support ignoreConfig for support multiple chain better
+
+### Patch Changes
+
+- Updated dependencies [dfa67c5]
+- Updated dependencies [2ae483c]
+  - @ant-design/web3-common@1.22.0
+  - @ant-design/web3-assets@1.14.3
+
+## 1.0.4
+
+### Patch Changes
+
+- @ant-design/web3-assets@1.14.2
+
+## 1.0.3
+
+### Patch Changes
+
+- @ant-design/web3-assets@1.14.1
+
+## 1.0.2
+
+### Patch Changes
+
+- Updated dependencies [640bce9]
+- Updated dependencies [3d6d7c6]
+  - @ant-design/web3-assets@1.14.0
+  - @ant-design/web3-common@1.21.0
+
 ## 1.0.1
 
 ### Patch Changes

@@ -1,5 +1,43 @@
 # @ant-design/web3-wagmi
 
+## 2.13.0
+
+### Minor Changes
+
+- 2ae483c: feat: support ignoreConfig for support multiple chain better
+
+### Patch Changes
+
+- Updated dependencies [dfa67c5]
+- Updated dependencies [2ae483c]
+  - @ant-design/web3-common@1.22.0
+  - @ant-design/web3-assets@1.14.3
+
+## 2.12.2
+
+### Patch Changes
+
+- @ant-design/web3-assets@1.14.2
+
+## 2.12.1
+
+### Patch Changes
+
+- @ant-design/web3-assets@1.14.1
+
+## 2.12.0
+
+### Minor Changes
+
+- 640bce9: feat: support base chain
+
+### Patch Changes
+
+- Updated dependencies [640bce9]
+- Updated dependencies [3d6d7c6]
+  - @ant-design/web3-assets@1.14.0
+  - @ant-design/web3-common@1.21.0
+
 ## 2.11.0
 
 ### Minor Changes

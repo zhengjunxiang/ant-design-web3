@@ -1,6 +1,6 @@
 {
   "name": "@ant-design/web3-common",
-  "version": "1.20.0",
+  "version": "1.22.0",
   "type": "module",
   "main": "dist/esm/index.js",
   "module": "dist/esm/index.js",
@@ -42,14 +42,14 @@
     "build": "father build"
   },
   "dependencies": {
-    "lodash-es": "^4.17.21"
+    "lodash-es": "^4.17.23"
   },
   "devDependencies": {
     "@types/react": "^18.3.5",
     "@types/react-dom": "^18.3.1",
     "@types/lodash-es": "^4.17.12",
     "antd": "^5.22.7",
-    "father": "^4.4.4",
+    "father": "^4.6.2",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "typescript": "^5.6.2"

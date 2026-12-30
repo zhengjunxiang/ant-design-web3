@@ -1,5 +1,39 @@
 # @ant-design/web3-assets
 
+## 1.14.3
+
+### Patch Changes
+
+- Updated dependencies [dfa67c5]
+- Updated dependencies [2ae483c]
+  - @ant-design/web3-common@1.22.0
+
+## 1.14.2
+
+### Patch Changes
+
+- Updated dependencies [cf5810d]
+  - @ant-design/web3-icons@1.16.0
+
+## 1.14.1
+
+### Patch Changes
+
+- Updated dependencies [31a8965]
+  - @ant-design/web3-icons@1.15.0
+
+## 1.14.0
+
+### Minor Changes
+
+- 640bce9: feat: support base chain
+- 3d6d7c6: feat(sui):rename SuiWallet to Slush
+
+### Patch Changes
+
+- Updated dependencies [640bce9]
+  - @ant-design/web3-common@1.21.0
+
 ## 1.13.0
 
 ### Minor Changes

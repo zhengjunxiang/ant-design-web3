@@ -1,5 +1,39 @@
 # @ant-design/web3-eth-web3js
 
+## 1.1.23
+
+### Patch Changes
+
+- Updated dependencies [dfa67c5]
+- Updated dependencies [2ae483c]
+  - @ant-design/web3-common@1.22.0
+  - @ant-design/web3-wagmi@2.13.0
+  - @ant-design/web3-assets@1.14.3
+
+## 1.1.22
+
+### Patch Changes
+
+- @ant-design/web3-assets@1.14.2
+- @ant-design/web3-wagmi@2.12.2
+
+## 1.1.21
+
+### Patch Changes
+
+- @ant-design/web3-assets@1.14.1
+- @ant-design/web3-wagmi@2.12.1
+
+## 1.1.20
+
+### Patch Changes
+
+- Updated dependencies [640bce9]
+- Updated dependencies [3d6d7c6]
+  - @ant-design/web3-assets@1.14.0
+  - @ant-design/web3-common@1.21.0
+  - @ant-design/web3-wagmi@2.12.0
+
 ## 1.1.19
 
 ### Patch Changes

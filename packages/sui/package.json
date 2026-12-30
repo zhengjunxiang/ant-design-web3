@@ -1,6 +1,6 @@
 {
   "name": "@ant-design/web3-sui",
-  "version": "1.0.12",
+  "version": "1.2.0",
   "main": "dist/lib/index.js",
   "module": "dist/esm/index.js",
   "typings": "dist/esm/index.d.ts",
@@ -48,15 +48,15 @@
   },
   "devDependencies": {
     "@mysten/dapp-kit": "^0.14.50",
-    "@mysten/sui": "^1.14.3",
+    "@mysten/sui": "^1.37.1",
     "@tanstack/react-query": "^5.40.1",
     "@types/debug": "^4.1.12",
-    "father": "^4.4.4",
+    "father": "^4.6.2",
     "typescript": "^5.6.2"
   },
   "peerDependencies": {
     "@mysten/dapp-kit": "^0.14.50",
-    "@mysten/sui": "^1.14.3",
+    "@mysten/sui": "^1.37.1",
     "@tanstack/react-query": "^5.40.1"
   },
   "publishConfig": {
